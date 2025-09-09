@@ -3,7 +3,7 @@ import BannerComponent from "./components/BannerComponent";
 
 function App() {
   return (
-    <div className="flex flex-col gap-5">
+    <div className="flex flex-col gap-5 items-center">
       <BannerComponent
         mode="square"
         carouselOnMobile={false}

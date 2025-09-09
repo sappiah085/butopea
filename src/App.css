@@ -1,6 +1,6 @@
 @import "tailwindcss";
 .BANNER_CONTAINER {
-    @apply max-w-[780px] px-2;
+    @apply max-w-[750px] px-2 md:px-0;
 }
 .image_size {
     @apply md:w-[250px] md:h-[250px] w-full aspect-square;
