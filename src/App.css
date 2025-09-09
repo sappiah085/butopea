@@ -1,0 +1,14 @@
+@import "tailwindcss";
+.BANNER_CONTAINER {
+    @apply max-w-[780px] px-2;
+}
+.image_size {
+    @apply md:w-[250px] md:h-[250px] w-full aspect-square;
+}
+.CAROUSEL_WIDTH {
+    @apply md:max-w-[250px] w-full md:w-fit;
+}
+.CTA_SIZE,
+.WIDTH_HEIGHT_RECT {
+    @apply md:w-[250px] md:h-[250px] h-[130px] w-full;
+}
